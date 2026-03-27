@@ -1,23 +1,27 @@
 # Codex Bilingual SWE Daily
 
-A Codex skill for practicing natural English or Japanese in software engineering work contexts.
+[English](./README.md) | [简体中文](./README.zh-CN.md) | [日本語](./README.ja.md)
 
-This skill is designed for intermediate learners who want to sound more natural in:
+A Codex skill for practicing natural English and Japanese in software engineering work contexts.
 
-- standups
+`bilingual-swe-daily` helps intermediate learners sound more natural in real team communication instead of textbook exercises.
+
+## What It Covers
+
+- Standups
 - Slack messages
 - 1:1s and meetings
-- code review comments
-- asking for help or raising blockers
-- polite disagreement
-- casual small talk with teammates
+- Code review comments
+- Asking for help and raising blockers
+- Polite disagreement and pushback
+- Casual small talk with teammates
 
-## Features
+## Highlights
 
-- English and Japanese modes in one skill
-- Daily practice format with expression cards, situation challenges, and natural-vs-unnatural comparisons
-- Software-engineering-specific scenarios instead of textbook language drills
-- Session log format for lightweight progress tracking
+- One skill with both English mode and Japanese mode
+- Daily practice structure with expression cards, situation challenges, and natural-vs-unnatural comparisons
+- Software-engineering-specific scenarios instead of generic business language drills
+- Lightweight session logs for continuity across sessions
 - Separate reference banks for English and Japanese expressions
 
 ## Repository Structure
@@ -25,6 +29,8 @@ This skill is designed for intermediate learners who want to sound more natural 
 ```text
 codex-bilingual-swe-daily/
 ├── README.md
+├── README.zh-CN.md
+├── README.ja.md
 ├── LICENSE
 ├── .gitignore
 ├── examples/
@@ -52,9 +58,9 @@ cp -R skills/bilingual-swe-daily ~/.codex/skills/
 
 Then restart Codex.
 
-### Option 2: Install with Codex skill installer
+### Option 2: Install with the Codex skill installer
 
-If this repository is published on GitHub, install it with:
+If this repository is published on GitHub:
 
 ```bash
 python3 ~/.codex/skills/.system/skill-installer/scripts/install-skill-from-github.py \
@@ -73,25 +79,16 @@ After installation, call the skill explicitly in prompts such as:
 - `Use bilingual-swe-daily to rewrite this Slack message in more natural Japanese`
 - `Use bilingual-swe-daily to make this PR comment sound more natural in English`
 
-More examples are in `examples/example-prompts.md`.
+More prompt examples are available in `examples/example-prompts.md`.
 
-## Publish to GitHub
+## Who This Is For
 
-From inside `codex-bilingual-swe-daily/`:
+This skill is designed for intermediate learners who already work in English or Japanese sometimes, but want to sound:
 
-```bash
-git init
-git add .
-git commit -m "feat: add bilingual codex skill for SWE language practice"
-```
-
-Then create a GitHub repository and push it:
-
-```bash
-git branch -M main
-git remote add origin git@github.com:<your-github-user>/codex-bilingual-swe-daily.git
-git push -u origin main
-```
+- more natural
+- more collaborative
+- less translated
+- more like a real software engineer on a team
 
 ## License
 
